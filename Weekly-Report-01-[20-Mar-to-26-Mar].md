@@ -3,6 +3,4 @@
      * Create the branches for new feature.
 
 ### Mr.Tanparit Hiranpijit ID : 59130500214
-
-
-
+    * Fix bugs in the new feature. 
