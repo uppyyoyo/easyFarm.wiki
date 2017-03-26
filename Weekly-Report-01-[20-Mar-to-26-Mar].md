@@ -8,3 +8,6 @@
 ### Mr.Tanparit Hiranpijit ID : 59130500214
     * Designed the new features of projects (hellmap).
     * Make farmer be able to jump.
+    * Create new tree.
+    * blood rain, if  the character touch the rain the power id reduce by 10.
+    * Commited the initial UI design in commit 4367ee1.
