@@ -7,3 +7,4 @@
 
 ### Mr.Tanparit Hiranpijit ID : 59130500214
     * Designed the new features of projects (hellmap).
+    * Make farmer be able to jump.
