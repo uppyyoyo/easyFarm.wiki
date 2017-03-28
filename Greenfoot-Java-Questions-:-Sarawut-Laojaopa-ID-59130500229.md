@@ -26,5 +26,5 @@
 11.	 What are Java’s “enum” classes?
      * “enum” is the class that can declare the data without sign or casting. The data that should declare in this class, such as sex, grades, color.
 12.	What are the basic “Interfaces” of the Java Collections Framework (JCF)?
-     * The classes or method that has already provide in Java. The “Interfaces” of the Java Collections Framework (JCF) can hold many types of collections in the variable.
+     * The classes or method that has already provide in Java. The “Interfaces” of the Java Collections Framework (JCF) can hold many types of collections in the same variable.
 
