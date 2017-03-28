@@ -1,6 +1,6 @@
-1.	Why is Java called the “Platform Independent Programming Language”?
-        A Java source code is compiled to bytecode by using Javac as a compiler and translated into machine language by Java virtual machine, which means  Java allows any program that complies by using JVM can be run on any operating systems.
-2.	What is the difference between JDK and JRE?                                                   
+##1.	Why is Java called the “Platform Independent Programming Language”?
+       *  A Java source code is compiled to bytecode by using Javac as a compiler and translated into machine language by Java virtual machine, which means  Java allows any program that complies by using JVM can be run on any operating systems.
+##2.	What is the difference between JDK and JRE?                                                   
 Java Runtime Environment or JRE is only used for executing any program that compiled by Java virtual machine, but Java Development Kit or JDK includes every feature, such as a compiler, JavaDoc, and others that provide developers to develop and access the java source code.
 3.	What are the primitive data types supported by Java? What is “Autoboxing and Unboxing”?
 -	There are 8 types of the primitive data types in Java, such as Boolean, Char, Byte, Short, Int, Long, Float, and Double
