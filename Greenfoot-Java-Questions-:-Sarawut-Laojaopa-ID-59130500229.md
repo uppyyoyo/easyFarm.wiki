@@ -8,7 +8,7 @@
 -	There are 8 types of the primitive data types in Java, such as Boolean, Char, Byte, Short, Int, Long, Float, and Double
 -	Autoboxing is defining any value by changing the data types automatically, no need to casting, and other ways are called Unboxing.
 4.	What does the “static” keyword as seen in “public static void main(String[] args)” mean?
-                The variable or method that uses static keyword, which means we can use this variable from another class or method, and no need to declare a new object of the class. For example, one object that uses the same static variable has changed the value, so the other objects that use this variable are also changed.
+       *  The variable or method that uses static keyword, which means we can use this variable from another class or method, and no need to declare a new object of the class. For example, one object that uses the same static variable has changed the value, so the other objects that use this variable are also changed.
 5.	Why can’t you access “non-static variables” in the “static” context?
  	Java will not know that variable if you try to access the variable that not static, java compiler will complain because they can only access the variable inside the method.
 6.	What is a constructor? What does a “default constructor” look like?
